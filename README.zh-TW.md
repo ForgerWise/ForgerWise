@@ -27,7 +27,7 @@
 - ⚡ **光線追蹤：3 小時以上 → 1.62 秒**：預測 1 萬個觀測點的 5 秒時間窗（10 Hz），不含一次性的城市初始化
 - 🎯 在羅馬、台北、紐約（18 組設定）中，RMSE 比未修正的神經網路預測**低 10–54%**；紐約密集高樓區的 precision **相對提升 32–91%**
 
-**IEEE SmartComp 2026** 第一作者 · 🏆 **情報處理學會 ITS 研究會 2026** 獎勵發表賞 · 期刊擴充版（JIP）條件式接受 · [詳細 →](https://yingchiehwang.com/zh-tw/research)
+**IEEE SmartComp 2026** 第一作者 · 🏆 **情報處理學會 ITS 研究會 2026** 優秀發表賞・獎勵發表賞 · 期刊擴充版（JIP）條件式接受 · [詳細 →](https://yingchiehwang.com/zh-tw/research)
 
 ### 🛠️ ForgerWise 作品
 
