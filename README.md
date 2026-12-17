@@ -25,7 +25,7 @@ Flying cars (Urban Air Mobility) will reflect sunlight into streets and windows.
 - ⚡ **Ray tracing: over 3 h → 1.62 s** to predict a 5-second window (10 Hz) at 10,000 observation points, after one-time city initialization
 - 🎯 **10–54% lower RMSE** than the raw neural prediction across Rome, Taipei, and New York (18 configurations), and a **32–91% relative gain in precision** in dense high-rise New York
 
-First author at **IEEE SmartComp 2026** · 🏆 **IPSJ ITS Workshop**: Encouragement Presentation Award (105th), Excellent Presentation Award (107th) · Journal extension conditionally accepted (JIP) · [Details →](https://yingchiehwang.com/research)
+First-author paper presentations: **IEEE SmartComp 2026** · **IPSJ 105th ITS Workshop** (🏆 Encouragement Presentation Award) · **IPSJ 121st MBL / 107th ITS Joint Workshop** (🏆 Excellent Presentation Award) · **DPSWS 2026** (demo / poster) · Journal extension conditionally accepted (JIP, revision submitted) · [Details →](https://yingchiehwang.com/research)
 
 ### 🛠️ Built under ForgerWise
 
