@@ -25,7 +25,7 @@ Flying cars (Urban Air Mobility) will reflect sunlight into streets and windows.
 - ⚡ **Ray tracing: over 3 h → 1.62 s** to predict a 5-second window (10 Hz) at 10,000 observation points, after one-time city initialization
 - 🎯 **10–54% lower RMSE** than the raw neural prediction across Rome, Taipei, and New York (18 configurations), and a **32–91% relative gain in precision** in dense high-rise New York
 
-First author at **IEEE SmartComp 2026** · 🏆 **IPSJ ITS Workshop**: Encouragement Presentation Award (105th), Excellent Presentation Award (107th) · Journal extension conditionally accepted (JIP) · [Details →](https://yingchiehwang.com/research)
+First-author paper presentations: **IEEE SmartComp 2026** · **IPSJ 105th ITS Workshop** (🏆 Encouragement Presentation Award) · **IPSJ 121st MBL / 107th ITS Joint Workshop** (🏆 Excellent Presentation Award) · **DPSWS 2026** (demo / poster) · Journal extension conditionally accepted (JIP, revision submitted) · [Details →](https://yingchiehwang.com/research)
 
 ### 🛠️ Built under ForgerWise
 
@@ -52,7 +52,7 @@ Track ingredients and expiry dates so food gets used before it goes to waste. [G
 
 <a href="https://galaxization.com"><img align="left" width="64" src="assets/apps/galaxization.png" alt="Galaxization icon"></a>
 
-**[Galaxization](https://galaxization.com)** · Desktop game · Windows · Rust + wgpu  
+**[Galaxization](https://galaxization.com)** · Desktop game (Steam) · Rust + wgpu  
 A galaxy and civilization simulator that lives on your Windows desktop wallpaper: while you work, civilizations rise, trade, fight and fall among 200,000 stars. Under 1% CPU, and it stops drawing when a game covers it. On Steam December 10, 2026. [Wishlist on Steam ↗](https://store.steampowered.com/app/5579400/Galaxization/)
 <br clear="left">
 
