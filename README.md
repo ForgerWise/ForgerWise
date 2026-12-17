@@ -52,7 +52,7 @@ Track ingredients and expiry dates so food gets used before it goes to waste. [G
 
 <a href="https://galaxization.com"><img align="left" width="64" src="assets/apps/galaxization.png" alt="Galaxization icon"></a>
 
-**[Galaxization](https://galaxization.com)** · Desktop game · Windows · Rust + wgpu  
+**[Galaxization](https://galaxization.com)** · Desktop game (Steam) · Rust + wgpu  
 A galaxy and civilization simulator that lives on your Windows desktop wallpaper: while you work, civilizations rise, trade, fight and fall among 200,000 stars. Under 1% CPU, and it stops drawing when a game covers it. On Steam December 10, 2026. [Wishlist on Steam ↗](https://store.steampowered.com/app/5579400/Galaxization/)
 <br clear="left">
 
