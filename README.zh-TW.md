@@ -24,10 +24,18 @@
 
 飛天車（Urban Air Mobility）會把陽光反射到街道與窗戶。我把問題拆成兩部分來預測整座城市的眩光：在無遮蔽環境中只訓練一次、不需重新訓練就能跨城市使用的幾何感知神經代理模型（PyTorch 3D-CNN + MLP），以及依各城市建築計算的幾何遮蔽修正。
 
-- ⚡ **光線追蹤：3 小時以上 → 1.62 秒**：預測 1 萬個觀測點的 5 秒時間窗（10 Hz），不含一次性的城市初始化
-- 🎯 在羅馬、台北、紐約（18 組設定）中，RMSE 比未修正的神經網路預測**低 10–54%**；紐約密集高樓區的 precision **相對提升 32–91%**
+- ⚡ **光線追蹤：3 小時以上 → 約 1.7 秒**：預測 1 萬個觀測點的 5 秒時間窗（10 Hz），不含一次性的城市初始化
+- 🎯 在羅馬、台北、紐約（18 組設定）中，RMSE 比未修正的神經網路預測**低 29–58%**；紐約密集高樓區的 precision **相對提升 31–53%**
 
-**IEEE SmartComp 2026** 第一作者 · 🏆 **情報處理學會 ITS 研究會** 獎勵發表賞（第 105 回）、優秀發表賞（第 107 回） · 期刊擴充版（JIP）條件式接受 · [詳細 →](https://yingchiehwang.com/zh-tw/research)
+**📄 5 篇論文，皆為第一作者**
+
+- **IEEE SmartComp 2026**（國際會議，有同儕審查）：論文發表，[IEEE Xplore](https://doi.org/10.1109/SmartComp69968.2026.00029)
+- **情報処理学会論文誌（JIP）**：有條件接受（修正稿已提交、再審中）
+- **日本資訊處理學會 第 121 回 MBL・第 107 回 ITS 聯合研究發表會**：論文發表，🏆 優秀發表賞
+- **日本資訊處理學會 第 105 回 ITS 研究會**：論文發表，🏆 獎勵發表賞
+- **DPSWS 2026**：論文發表（Demo／Poster）
+
+第 107 回 ITS 的論文是[可模擬下洗氣流的農業無人機模擬器](https://yingchiehwang.com/zh-tw/research/agri-uav)，其餘四篇是飛天車的研究。[詳細 →](https://yingchiehwang.com/zh-tw/research)
 
 ### 🛠️ ForgerWise 作品
 
@@ -54,8 +62,8 @@
 
 <a href="https://galaxization.com"><img align="left" width="64" src="assets/apps/galaxization.png" alt="Galaxization icon"></a>
 
-**[Galaxization](https://galaxization.com)** · 桌面遊戲 · Windows · Rust + wgpu  
-住在 Windows 桌布上的星系文明模擬器：你工作的時候，文明在 20 萬顆恆星之間興起、貿易、開戰、衰亡。CPU 用不到 1%，遊戲蓋住它時就停止繪製。2026 年 12 月 11 日在 Steam 推出。 [加入 Steam 願望清單 ↗](https://store.steampowered.com/app/5579400/Galaxization/)
+**[Galaxization](https://galaxization.com)** · 桌面遊戲（Steam）· Rust + wgpu  
+住在 Windows 桌布上的星系文明模擬器：你工作的時候，文明在 20 萬顆恆星之間興起、貿易、開戰、衰亡。CPU 用不到 1%，遊戲蓋住它時就停止繪製。已在 Steam 推出。 [前往 Steam 取得 ↗](https://store.steampowered.com/app/5579400/Galaxization/)
 <br clear="left">
 
 <a href="https://www.victarc.com/"><img align="left" width="64" src="assets/apps/victarc.png" alt="Victarc icon"></a>
@@ -72,6 +80,7 @@
 
 ### 💼 經歷
 
+**Timee** · 2026年12月 · 1 個月就職型實習 — 在 CRE 團隊，主要協助開發公司內部服務  
 **How Television** · 2026年10月 · 2 天開發實習 — 以 Claude Code 與 GitHub PR／CI 開發；課題 KPI 於全體參加者中前 3 名  
 **M3** · 2026年10月 · 2 天資料分析實習 — 針對虛構商業案例，以資料分析提出推廣策略（pandas、statsmodels）  
 **Stanby** · 2026年8月 · 4 天黑客松 — 自動應徵功能的架構與 Python 後端；完成可操作的 demo  

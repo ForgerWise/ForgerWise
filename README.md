@@ -22,10 +22,18 @@
 
 Flying cars (Urban Air Mobility) will reflect sunlight into streets and windows. I predict this glare across a whole city by splitting the problem in two: a geometry-aware neural surrogate (PyTorch 3D-CNN + MLP) trained once in an unoccluded environment and reused across cities without retraining, plus a geometric occlusion correction for each city's buildings.
 
-- ⚡ **Ray tracing: over 3 h → 1.62 s** to predict a 5-second window (10 Hz) at 10,000 observation points, after one-time city initialization
-- 🎯 **10–54% lower RMSE** than the raw neural prediction across Rome, Taipei, and New York (18 configurations), and a **32–91% relative gain in precision** in dense high-rise New York
+- ⚡ **Ray tracing: over 3 h → about 1.7 s** to predict a 5-second window (10 Hz) at 10,000 observation points, after one-time city initialization
+- 🎯 **29–58% lower RMSE** than the raw neural prediction across Rome, Taipei, and New York (18 configurations), and a **31–53% relative gain in precision** in dense high-rise New York
 
-First-author paper presentations: **IEEE SmartComp 2026** · **IPSJ 105th ITS Workshop** (🏆 Encouragement Presentation Award) · **IPSJ 121st MBL / 107th ITS Joint Workshop** (🏆 Excellent Presentation Award) · **DPSWS 2026** (demo / poster) · Journal extension conditionally accepted (JIP, revision submitted) · [Details →](https://yingchiehwang.com/research)
+**📄 5 papers, all first author**
+
+- **IEEE SmartComp 2026** (international, peer-reviewed): paper presentation, [IEEE Xplore](https://doi.org/10.1109/SmartComp69968.2026.00029)
+- **Journal of Information Processing (JIP)**: conditionally accepted (revision submitted, under re-review)
+- **IPSJ 121st MBL / 107th ITS Joint Workshop**: paper presentation, 🏆 Excellent Presentation Award
+- **IPSJ 105th ITS Workshop**: paper presentation, 🏆 Encouragement Presentation Award
+- **DPSWS 2026**: paper presentation (demo / poster)
+
+The 107th ITS paper is on [a drone simulator that models rotor downwash](https://yingchiehwang.com/research/agri-uav); the other four are on flying cars. [Details →](https://yingchiehwang.com/research)
 
 ### 🛠️ Built under ForgerWise
 
@@ -53,7 +61,7 @@ Track ingredients and expiry dates so food gets used before it goes to waste. [G
 <a href="https://galaxization.com"><img align="left" width="64" src="assets/apps/galaxization.png" alt="Galaxization icon"></a>
 
 **[Galaxization](https://galaxization.com)** · Desktop game (Steam) · Rust + wgpu  
-A galaxy and civilization simulator that lives on your Windows desktop wallpaper: while you work, civilizations rise, trade, fight and fall among 200,000 stars. Under 1% CPU, and it stops drawing when a game covers it. On Steam December 10, 2026. [Wishlist on Steam ↗](https://store.steampowered.com/app/5579400/Galaxization/)
+A galaxy and civilization simulator that lives on your Windows desktop wallpaper: while you work, civilizations rise, trade, fight and fall among 200,000 stars. Under 1% CPU, and it stops drawing when a game covers it. Out now on Steam. [Get it on Steam ↗](https://store.steampowered.com/app/5579400/Galaxization/)
 <br clear="left">
 
 <a href="https://www.victarc.com/"><img align="left" width="64" src="assets/apps/victarc.png" alt="Victarc icon"></a>
@@ -70,6 +78,7 @@ A shared care log for families and caregivers, each in their own language: messa
 
 ### 💼 Experience
 
+**Timee** · Dec 2026 · 1-month internship — supported the development of internal services in the CRE team  
 **How Television** · Oct 2026 · 2-day developer internship — built with Claude Code and GitHub PRs/CI; top 3 of all participants on the challenge KPI  
 **M3** · Oct 2026 · 2-day data analysis internship — data-driven promotion proposal for a fictional business case (pandas, statsmodels)  
 **Stanby** · Aug 2026 · 4-day hackathon — architecture and Python backend for an auto-apply feature; working demo  

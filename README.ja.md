@@ -24,10 +24,18 @@
 
 空飛ぶクルマ（Urban Air Mobility）は、太陽光を街路や窓に反射します。都市全体のまぶしさを予測するため、問題を二つに分けました。遮蔽のない環境で一度だけ学習し、再学習なしで都市をまたいで使える幾何情報を考慮したニューラルサロゲート（PyTorch 3D-CNN + MLP）と、都市ごとの建物から計算する幾何学的な遮蔽補正です。
 
-- ⚡ **レイトレーシング：3 時間超 → 1.62 秒**：1 万地点・5 秒間（10 Hz）の予測、都市の初回初期化後
-- 🎯 ローマ・台北・ニューヨーク（18 設定）で、補正前のニューラル予測より **RMSE を 10–54% 改善**。高層が密集するニューヨークで precision を**相対 32–91% 向上**
+- ⚡ **レイトレーシング：3 時間超 → 約 1.7 秒**：1 万地点・5 秒間（10 Hz）の予測、都市の初回初期化後
+- 🎯 ローマ・台北・ニューヨーク（18 設定）で、補正前のニューラル予測より **RMSE を 29–58% 改善**。高層が密集するニューヨークで precision を**相対 31–53% 向上**
 
-**IEEE SmartComp 2026** 筆頭著者 · 🏆 **情報処理学会 ITS 研究会** 奨励発表賞（第105回）、優秀発表賞（第107回） · 論文誌（JIP）拡張版が条件付き採録 · [詳しく →](https://yingchiehwang.com/ja/research)
+**📄 論文5本、すべて筆頭著者**
+
+- **IEEE SmartComp 2026**（国際会議、査読あり）：論文発表、[IEEE Xplore](https://doi.org/10.1109/SmartComp69968.2026.00029)
+- **情報処理学会論文誌（JIP）**：条件付き採録（修正稿提出済み・再審中）
+- **情報処理学会 第121回MBL・第107回ITS合同研究発表会**：論文発表、🏆 優秀発表賞
+- **情報処理学会 第105回ITS研究会**：論文発表、🏆 奨励発表賞
+- **DPSWS 2026**：論文発表（デモ・ポスター）
+
+第107回ITSの論文は[ダウンウォッシュを再現できる農業用ドローンシミュレータ](https://yingchiehwang.com/ja/research/agri-uav)、ほかの4本は空飛ぶクルマの研究です。[詳しく →](https://yingchiehwang.com/ja/research)
 
 ### 🛠️ ForgerWise のプロダクト
 
@@ -54,8 +62,8 @@
 
 <a href="https://galaxization.com"><img align="left" width="64" src="assets/apps/galaxization.png" alt="Galaxization icon"></a>
 
-**[Galaxization](https://galaxization.com)** · デスクトップゲーム · Windows · Rust + wgpu  
-Windows のデスクトップ壁紙の中で動く銀河文明シミュレーターです。作業している間も、20万の恒星のあいだで文明が興り、交易し、戦い、滅びていきます。CPU 使用率は1%未満で、ゲームに覆われている間は描画を止めます。2026年12月11日に Steam で発売。 [Steam でウィッシュリストに追加 ↗](https://store.steampowered.com/app/5579400/Galaxization/)
+**[Galaxization](https://galaxization.com)** · デスクトップゲーム（Steam）· Rust + wgpu  
+Windows のデスクトップ壁紙の中で動く銀河文明シミュレーターです。作業している間も、20万の恒星のあいだで文明が興り、交易し、戦い、滅びていきます。CPU 使用率は1%未満で、ゲームに覆われている間は描画を止めます。Steam で発売中。 [Steam で入手 ↗](https://store.steampowered.com/app/5579400/Galaxization/)
 <br clear="left">
 
 <a href="https://www.victarc.com/"><img align="left" width="64" src="assets/apps/victarc.png" alt="Victarc icon"></a>
@@ -72,6 +80,7 @@ LoL プロの試合で、どちらがどれだけ勝ちそうかを予測しま�
 
 ### 💼 経歴
 
+**タイミー** · 2026年12月 · 1か月間の就職型インターン — CREチームで、主に社内サービスの開発を支援  
 **ハウテレビジョン** · 2026年10月 · 2日間の開発インターン — Claude Code と GitHub の PR／CI で開発。課題の KPI で全参加者中上位 3 位  
 **エムスリー** · 2026年10月 · 2日間のデータ分析インターン — 架空のビジネスケースで、データに基づく販促施策を提案（pandas、statsmodels）  
 **スタンバイ** · 2026年8月 · 4日間のハッカソン — 自動応募機能のアーキテクチャと Python バックエンド。操作可能なデモを完成  
