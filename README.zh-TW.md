@@ -81,11 +81,11 @@
 ### 💼 經歷
 
 **Timee** · 2026年12月 · 1 個月就職型實習 — 在 CRE 團隊，主要協助開發公司內部服務  
-**How Television** · 2026年10月 · 2 天開發實習 — 以 Claude Code 與 GitHub PR／CI 開發；課題 KPI 於全體參加者中前 3 名  
-**M3** · 2026年10月 · 2 天資料分析實習 — 針對虛構商業案例，以資料分析提出推廣策略（pandas、statsmodels）  
-**Stanby** · 2026年8月 · 4 天黑客松 — 自動應徵功能的架構與 Python 後端；完成可操作的 demo  
-**PKSHA Technology** · 2024年9月 · 2 週 — 以 LLM 摘要排名 Slack 貼文的 serverless 工具（AWS Lambda、EventBridge、Azure AI）  
-**H&K** · 2023年12月 – 2024年5月 · 兼職 — HubSpot × fincode 金流串接（Flask、AWS Lambda）；專案在上線前中止
+**How Television** · 2026年10月 · 2 天開發實習 — 以 Claude Code 與 GitHub PR／CI 開發；成績在全體參加者中前 3 名  
+**M3** · 2026年10月 · 2 天資料分析實習 — 針對虛構案例，以資料分析提出方案（pandas、statsmodels）  
+**Stanby** · 2026年8月 · 4 天黑客松 — 5 人團隊；提出核心功能，負責架構、Python 後端與資料庫；完成可操作的 demo  
+**PKSHA Technology** · 2024年9月 · 2 週 — 4 人團隊；使用 LLM 的公司內部工具，負責架構與後端（Python、AWS Lambda）  
+**H&K** · 2023年12月 – 2024年5月 · 兼職 — 串接兩個外部服務、把人工作業自動化的 App（Python、Flask、AWS Lambda）
 
 ### 🧰 技術
 

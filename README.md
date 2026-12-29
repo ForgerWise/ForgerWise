@@ -79,11 +79,11 @@ A shared care log for families and caregivers, each in their own language: messa
 ### 💼 Experience
 
 **Timee** · Dec 2026 · 1-month internship — supported the development of internal services in the CRE team  
-**How Television** · Oct 2026 · 2-day developer internship — built with Claude Code and GitHub PRs/CI; top 3 of all participants on the challenge KPI  
-**M3** · Oct 2026 · 2-day data analysis internship — data-driven promotion proposal for a fictional business case (pandas, statsmodels)  
-**Stanby** · Aug 2026 · 4-day hackathon — architecture and Python backend for an auto-apply feature; working demo  
-**PKSHA Technology** · Sep 2024 · 2 weeks — serverless Slack ranking tool with LLM summaries (AWS Lambda, EventBridge, Azure AI)  
-**H&K** · Dec 2023 – May 2024 · part-time — HubSpot × fincode payment integration (Flask, AWS Lambda); the project was discontinued before launch
+**How Television** · Oct 2026 · 2-day developer internship — built with Claude Code and GitHub PRs/CI; top 3 of all participants  
+**M3** · Oct 2026 · 2-day data analysis internship — data-based proposal for a fictional case (pandas, statsmodels)  
+**Stanby** · Aug 2026 · 4-day hackathon — proposed the core feature; architecture, Python backend, and database; working demo in a team of five  
+**PKSHA Technology** · Sep 2024 · 2 weeks — internal tool that uses an LLM, in a team of four; architecture and backend (Python, AWS Lambda)  
+**H&K** · Dec 2023 – May 2024 · part-time — app that connects two external services and automates manual work (Python, Flask, AWS Lambda)
 
 ### 🧰 Tech stack
 
