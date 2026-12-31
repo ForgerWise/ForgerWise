@@ -13,11 +13,11 @@ const BADGE = {
   logoColor: 'white',
 };
 
-// Rounds down so the badge never overstates the count (1,734 -> "1.7K").
+// Rounds to the nearest shown digit (2,867 -> "2.9K").
 export function formatCount(n) {
-  const short = (value, unit) => `${Math.floor(value * 10) / 10}${unit}`;
-  if (n >= 1_000_000) return short(n / 1_000_000, 'M');
-  if (n >= 10_000) return `${Math.floor(n / 1000)}K`;
+  const short = (value, unit) => `${Math.round(value * 10) / 10}${unit}`;
+  if (n >= 999_500) return short(n / 1_000_000, 'M');
+  if (n >= 10_000) return `${Math.round(n / 1000)}K`;
   if (n >= 1000) return short(n / 1000, 'K');
   return String(n);
 }
